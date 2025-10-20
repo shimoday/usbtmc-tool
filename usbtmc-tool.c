@@ -90,6 +90,7 @@ int main(int argc, char *argv[])
 		case 'w':
 			is_write = 1;
 			value_str = optarg;
+			break;
 		default:
 			usage();
 			break;
