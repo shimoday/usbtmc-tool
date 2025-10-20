@@ -144,7 +144,7 @@ int main(int argc, char *argv[])
 			printf("Failed to read\n");
 			goto out;
 		}
-		printf("%s\n", read_buf);
+		printf("%s", read_buf);
 	}
 out:
 	close(fd);
