@@ -25,15 +25,15 @@ static void usage(void)
 	printf(" -r             : Read mode\n");
 	printf(" -v             : verbose output\n");
 	printf(" -w write value : Write mode with value\n");
-	printf("key names: *IDS, VOLT, CURR, OUTP\n");
+	printf("key names: *IDN, VOLT, CURR, OUTP\n");
 }
 
 static int usbtmc_tool_make_write_str(char *write_str, size_t bufsize,
 				      char *key_name, int is_read, int is_write,
 				      char *value_str)
 {
-	const char *allow_key_names[] = { "*IDS", "VOLT", "CURR", "OUTP" };
-	const char *prohibit_write_key_names[] = { "*IDS" };
+	const char *allow_key_names[] = { "*IDN", "VOLT", "CURR", "OUTP" };
+	const char *prohibit_write_key_names[] = { "*IDN" };
 	int i;
 
 	if (is_write) {
