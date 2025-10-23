@@ -1,0 +1,30 @@
+This is a simple Linux application for a usbtmc device.
+
+Usage:
+
+version 0.1
+arguments:
+ -d device name : Use device name (for example /dev/usbtmc0)
+ -k key name    : Key name
+ -r             : Read mode
+ -v             : verbose output
+ -w write value : Write mode with value
+key names: *IDN, VOLT, CURR, OUTP
+
+Example 1:
+
+Get a parameter from your usbtmc device:
+
+$ sudo ./usbtmc-tool -d /dev/usbtmc0 -k *IDN -r
+KIKUSUI,PMX18-5A,FR******,IFC01.56.0015 IOC01.10.0070
+
+Example 2:
+
+Set a new parameter to your usbtmc device:
+
+$ sudo ./usbtmc-tool -d /dev/usbtmc0 -k OUTP -w ON
+
+License:
+
+This application is licensed under the GPL-2.0-only.
+See COPYING about the detail.
